@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Збери друзів, роздай ролі та з'ясуй, хто ховається за маскою. Почни гру в Мафію."
+    />
+    <meta name="theme-color" content="#10110f" />
+    <title>Мафія — ніч починається</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Мафія — на головну">
+        <span class="brand-mark" aria-hidden="true">М</span>
+        <span>Мафія<span class="brand-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <a href="#about">Як грати</a>
+        <a href="#roles">Ролі</a>
+      </nav>
+      <a class="header-cta" href="#start">Почати гру <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="start">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> Місто засинає. Гра починається.</div>
+          <h1>У кожного<br />є <span>своя</span> таємниця.</h1>
+          <p class="hero-description">
+            Вдень шукайте правду. Вночі бережіться. Збери друзів за одним столом і
+            дізнайся, хто грає не на вашому боці.
+          </p>
+          <div class="hero-actions">
+            <button class="button button-primary" id="open-game" type="button">
+              <span>Почати гру</span><span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+            <a class="text-link" href="#about">Як це працює <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="player-note">
+            <div class="player-dots" aria-hidden="true">
+              <span>А</span><span>М</span><span>І</span><span>+</span>
+            </div>
+            <p><strong>4–12 гравців</strong><br />Одна компанія. Жодної довіри.</p>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Нічне місто, де ховається мафія" role="img">
+          <div class="moon"></div>
+          <div class="city-glow"></div>
+          <div class="cityline cityline-back">
+            <i style="--h: 31%; --w: 9%"></i><i style="--h: 47%; --w: 12%"></i>
+            <i style="--h: 36%; --w: 8%"></i><i style="--h: 57%; --w: 12%"></i>
+            <i style="--h: 41%; --w: 9%"></i><i style="--h: 49%; --w: 12%"></i>
+            <i style="--h: 34%; --w: 10%"></i><i style="--h: 53%; --w: 11%"></i>
+          </div>
+          <div class="cityline cityline-front">
+            <i style="--h: 43%; --w: 12%"></i><i style="--h: 34%; --w: 10%"></i>
+            <i style="--h: 55%; --w: 13%"></i><i style="--h: 41%; --w: 12%"></i>
+            <i style="--h: 59%; --w: 13%"></i><i style="--h: 37%; --w: 10%"></i>
+            <i style="--h: 48%; --w: 12%"></i>
+          </div>
+          <div class="figure">
+            <div class="figure-hat"></div><div class="figure-head"></div>
+            <div class="figure-coat"></div>
+          </div>
+          <div class="art-caption"><span>01 / 03</span><span>Вулиці не пробачають помилок</span></div>
+          <span class="art-crosshair" aria-hidden="true">✳</span>
+        </div>
+        <div class="hero-index" aria-hidden="true">ОПЕРАЦІЯ № 001 — НІЧНЕ МІСТО</div>
+      </section>
+
+      <section class="ticker" aria-label="Ключові елементи гри">
+        <div class="ticker-track">
+          <span>БЛЕФУЙ</span><b>✳</b><span>СПОСТЕРІГАЙ</span><b>✳</b>
+          <span>ДОВІРЯЙ</span><b>✳</b><span>СУМНІВАЙСЯ</span><b>✳</b>
+          <span>БЛЕФУЙ</span><b>✳</b><span>СПОСТЕРІГАЙ</span><b>✳</b>
+          <span>ДОВІРЯЙ</span><b>✳</b><span>СУМНІВАЙСЯ</span><b>✳</b>
+        </div>
+      </section>
+
+      <section class="about section-wrap" id="about">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="section-number">01</span> Правила в двох словах</p>
+          <h2>Говори. <span>Слухай.</span><br />Не видавай себе.</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span class="step-number">01</span>
+            <div><h3>Отримай роль</h3><p>Мафія чи мирний житель? Твоя роль — секрет. Не дай нікому зазирнути в карту.</p></div>
+            <span class="step-symbol" aria-hidden="true">◉</span>
+          </article>
+          <article class="step">
+            <span class="step-number">02</span>
+            <div><h3>Переживи ніч</h3><p>Мафія обирає жертву. Місто спить, а детектив шукає сліди.</p></div>
+            <span class="step-symbol" aria-hidden="true">☾</span>
+          </article>
+          <article class="step">
+            <span class="step-number">03</span>
+            <div><h3>Знайди зрадника</h3><p>Обговорюйте, підозрюйте, голосуйте. Місто переможе, якщо викриє мафію.</p></div>
+            <span class="step-symbol" aria-hidden="true">⌖</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="roles section-wrap" id="roles">
+        <div class="roles-heading">
+          <div>
+            <p class="eyebrow"><span class="section-number">02</span> Хто є хто</p>
+            <h2>Обличчя за <span>масками.</span></h2>
+          </div>
+          <p>Кожна роль змінює правила. Але найкраща зброя — переконливий погляд.</p>
+        </div>
+        <div class="role-grid">
+          <article class="role-card role-mafia">
+            <span class="role-glyph" aria-hidden="true">♠</span><span class="role-tag">КОМАНДА МАФІЇ</span>
+            <h3>Мафія</h3><p>Вдень — як усі. Вночі — обирає, хто не побачить ранку.</p>
+            <span class="role-count">01 — 03</span>
+          </article>
+          <article class="role-card">
+            <span class="role-glyph" aria-hidden="true">⌕</span><span class="role-tag">КОМАНДА МІСТА</span>
+            <h3>Детектив</h3><p>Щоночі перевіряє одного гравця. Знання — сила, якщо йому повірять.</p>
+            <span class="role-count">01</span>
+          </article>
+          <article class="role-card">
+            <span class="role-glyph" aria-hidden="true">✚</span><span class="role-tag">КОМАНДА МІСТА</span>
+            <h3>Лікар</h3><p>Щоночі може врятувати одного гравця. Можливо, навіть себе.</p>
+            <span class="role-count">01</span>
+          </article>
+          <article class="role-card role-citizen">
+            <span class="role-glyph" aria-hidden="true">◌</span><span class="role-tag">КОМАНДА МІСТА</span>
+            <h3>Мирний житель</h3><p>Став запитання, помічай деталі й допоможи місту знайти правду.</p>
+            <span class="role-count">∞</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <div class="final-mark" aria-hidden="true">М</div>
+        <p class="eyebrow">Місто чекає на тебе</p>
+        <h2>Твій хід.</h2>
+        <button class="button button-primary" id="open-game-bottom" type="button">
+          <span>Зібрати гравців</span><span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <span class="final-coordinate">50°27′00.0″N&nbsp; 30°31′24.0″E</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#"><span class="brand-mark" aria-hidden="true">М</span><span>Мафія<span class="brand-period">.</span></span></a>
+      <span>Зроблено для довгих ночей і коротких алібі.</span>
+      <a href="#start">Нагору ↑</a>
+    </footer>
+
+    <dialog class="game-dialog" id="game-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="close-game" type="button" aria-label="Закрити">×</button>
+      <div class="dialog-content" id="dialog-content">
+        <p class="eyebrow"><span class="status-dot"></span> Підготовка до гри</p>
+        <h2 id="dialog-title">Хто за столом?</h2>
+        <p class="dialog-intro">Додай імена гравців — ми таємно роздамо ролі. Потрібно від 4 до 12 гравців.</p>
+        <div class="player-inputs" id="player-inputs"></div>
+        <button class="add-player" id="add-player" type="button">＋ Додати гравця</button>
+        <button class="button button-primary start-game" id="start-game" type="button">
+          <span>Роздати ролі</span><span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="form-error" id="form-error" role="alert"></p>
+      </div>
+      <div class="deal-screen" id="deal-screen" hidden>
+        <p class="eyebrow"><span class="status-dot"></span> Тільки для твоїх очей</p>
+        <span class="deal-progress" id="deal-progress"></span>
+        <h2 id="deal-title"></h2>
+        <div class="role-reveal" id="role-reveal">
+          <span class="reveal-glyph" id="reveal-glyph"></span>
+          <p class="reveal-label">ТВОЯ РОЛЬ</p>
+          <p class="reveal-role" id="reveal-role"></p>
+          <p class="reveal-description" id="reveal-description"></p>
+        </div>
+        <button class="button button-primary deal-button" id="reveal-role-button" type="button">Показати мою роль <span class="button-arrow">◉</span></button>
+        <button class="button button-primary deal-button" id="next-player" type="button" hidden>Передати наступному <span class="button-arrow">↗</span></button>
+        <p class="privacy-note" id="privacy-note">Переконайся, що інші не дивляться на екран.</p>
+      </div>
+      <div class="deal-screen game-ready" id="game-ready" hidden>
+        <p class="eyebrow"><span class="status-dot"></span> Усі ролі роздані</p>
+        <span class="ready-symbol" aria-hidden="true">✳</span>
+        <h2>Місто засинає.</h2>
+        <p class="dialog-intro">Усі отримали свої ролі. Покладіть телефони, сядьте зручніше — і нехай ведучий оголосить першу ніч.</p>
+        <button class="button button-primary deal-button" id="play-again" type="button">Нова гра <span class="button-arrow">↻</span></button>
+      </div>
+    </dialog>
+  </body>
+</html>
