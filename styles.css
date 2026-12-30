@@ -110,6 +110,14 @@ h1, h2, h3, p { margin-top: 0; }
 .final-mark { display: grid; place-items: center; width: 42px; height: 42px; margin-bottom: 18px; border: 1px solid #d3f36b75; color: var(--acid); font: 20px var(--serif); transform: rotate(-8deg); }
 .final-cta .eyebrow { margin-bottom: 12px; color: #b2b29f; }
 .final-cta h2 { margin-bottom: 24px; font: 500 53px var(--serif); }
+.store-caption { margin: 20px 0 10px; color: #a4a497; font: 8px var(--mono); letter-spacing: .3px; }
+.store-links { display: flex; justify-content: center; gap: 9px; }
+.store-badge { min-width: 138px; height: 43px; padding: 5px 12px; display: flex; align-items: center; gap: 9px; text-align: left; background: #080907; border: 1px solid #67685c; border-radius: 5px; transition: border-color .2s, transform .2s; }
+.store-badge:hover { border-color: var(--acid); transform: translateY(-2px); }
+.store-badge svg { width: 23px; height: 23px; fill: #f0eee7; flex: 0 0 auto; }
+.store-label { display: flex; flex-direction: column; gap: 2px; }
+.store-label span { color: #b5b4aa; font: 6px var(--mono); letter-spacing: .5px; }
+.store-label strong { color: #f0eee7; font: 600 12px var(--sans); white-space: nowrap; }
 .final-coordinate { position: absolute; bottom: 20px; color: #707166; font: 8px var(--mono); letter-spacing: .7px; }
 .site-footer { min-height: 74px; padding: 0 7.1%; display: flex; align-items: center; justify-content: space-between; color: #898980; font: 9px var(--mono); }
 .site-footer .brand { color: var(--ink); font: 700 15px var(--sans); }
